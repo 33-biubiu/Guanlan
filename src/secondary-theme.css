@@ -1,0 +1,156 @@
+/* 账户、产品与测算共用的金额卡片 */
+.kpi-card, .owner-card, .platform-card, .goal-card, .research-card, .account-branch {
+  background: #fffefa;
+  box-shadow: var(--shadow);
+}
+.kpi-card, .owner-card, .platform-card { container-type: inline-size }
+.kpi-value, .platform-value, .owner-categories strong, .detail-value {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+@supports (font-size: 1cqi) {
+  .kpi-card .kpi-value, .platform-card .platform-value, .owner-card .platform-value {
+    font-size: clamp(1.125rem, 10cqi, 1.65rem);
+  }
+}
+.kpi-card.featured {
+  background: linear-gradient(115deg, #ffe899, #ffce3e);
+  border-color: #edbc36;
+  color: var(--ink);
+}
+.featured .kpi-label, .featured .kpi-meta { color: #66470f }
+.kpi-meta, .stat-row, .allocation-row, .donut-label, .empty-state, .asset-code,
+.balance-table .asset-code, .balance-table th, .institution-card .card-subtitle,
+.detail-label, .metric > span, .task-text small, .notification-body small { color: var(--muted) }
+.stat-row strong, .allocation-row strong, .owner-categories strong, .donut-value,
+.asset-name, .detail-value, .metric strong, .empty-state strong, .empty-state h3,
+.stat-row .card-title, .task-row strong, .brief-item strong { color: var(--ink) }
+.metric, .fee-entry { background: var(--bg) }
+.owner-card, .account-branch { border-radius: var(--radius) }
+.owner-avatar, .platform-logo, .platform-logo.platform-0, .asset-icon,
+.notification-icon, .feature-icon, .brief-tag, .badge.blue {
+  background: var(--blue-soft);
+  color: #895710;
+}
+.owner-card:nth-child(2) .owner-avatar, .platform-logo.platform-1, .feature-icon.teal, .brief-tag.teal {
+  background: #eaf0fa;
+  color: #455f89;
+}
+.badge.purple, .platform-logo.platform-2 { background: #f1ecfa; color: #6a5096 }
+.owner-card:nth-child(3) .owner-avatar, .badge.neutral { background: #f3f0e9; color: #655e51 }
+.badge.warning, .brief-tag.amber, .brief-tag.risk { background: #ffefd8; color: #94510e }
+.badge.negative { background: #eaf1fc }
+/* 定投关联和导入校验为状态标签，金额涨跌独立配色。 */
+:is(td, .import-summary) .badge.positive { background: #fff2bf; color: #704a0d !important }
+.donut { background: #ece8df }
+.donut::before { background: #fffefa }
+.progress-track { background: #eeeae0 }
+.progress-fill { background: #f5b827 }
+.goal-card .stat-row strong, .range-field > span strong { color: #895710 }
+
+/* 账户选择、筛选与展开 */
+button.platform-card:hover { border-color: #dfbd69; box-shadow: 0 4px 14px #6e480c0d }
+button.platform-card.selected {
+  background: #fff9e5;
+  border-color: #d69e22;
+  box-shadow: 0 0 0 2px #ffce3e45;
+}
+.chip, .tab, .check-row, .field, .task-row, .research-card :is(p, ul), .brief-item p,
+.notification-body p { color: #62594b }
+.chip, .security-result, .asset-choice { background: #fffefa }
+.chip:hover, .security-result:hover, .asset-choice:hover {
+  background: #fff8dd;
+  color: var(--ink);
+  border-color: #dfbd69;
+}
+.chip.active { background: #ffdf78; border-color: #f4c442; color: var(--ink); font-weight: 550 }
+.tab:hover, .tab.active, .source-link, .advanced-fields > summary, .plan-evidence > summary { color: #895710 }
+.tab.active { border-bottom-color: #e9ad17; font-weight: 600 }
+.tab:focus-visible, .account-branch-summary:focus-visible { outline-offset: -3px }
+.advanced-fields > summary, .plan-evidence > summary { cursor: pointer }
+.advanced-fields > summary:hover, .plan-evidence > summary:hover, .institution-toggle:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.account-branch-summary { background: #faf8f2 }
+.account-branch-summary::before { background: #fffefa; color: #895710; border-color: #e1d6bd }
+.account-branch[open] > .account-branch-summary { background: #fff8e1 }
+.account-branch-summary:hover, .account-branch[open] > .account-branch-summary:hover { background: #fff2c5 }
+.account-branch[open] > .account-branch-summary::before { background: #ffce3e; border-color: #ffce3e; color: var(--ink) }
+
+/* 到期测算、机构对账与定投 */
+.deposit-kpis .kpi-card:is(:nth-child(2), :nth-child(3)) { background: #fff8e2; border-color: #f0dfae }
+.deposit-kpis .kpi-card:is(:nth-child(2), :nth-child(3)) .kpi-value,
+.deposit-branch .account-branch-stats > span:is(:nth-child(2), :nth-child(3)) > strong,
+.balance-table td.maturity-value, .maturity-preview strong { color: #895710 }
+.institution-matrix thead th, .institution-matrix td[data-label]::before { color: var(--muted) }
+.institution-toggle::before { border-color: currentColor }
+.institution-matrix .institution-total { color: var(--ink) }
+.institution-matrix .no-balance { color: #908675 }
+.institution-matrix .institution-row th { background: #fffefa }
+.institution-matrix .institution-items :is(th, td), .institution-matrix .institution-items tr {
+  background: #faf8f2;
+  color: #62594b;
+}
+.institution-matrix tfoot tr, .institution-matrix tfoot tr > :is(th, td) { background: #fff3c9; color: #694507 }
+.plan-calendar article { min-width: 0; overflow-wrap: anywhere; background: #faf8f2 }
+.plan-calendar article:first-child { background: #fff8e2; border-color: #f0dfae }
+.plan-evidence { margin-top: 4px }
+.plan-evidence p { white-space: normal; max-width: 28em; overflow-wrap: anywhere; color: var(--muted) }
+
+/* 输入、校验与文件导入 */
+:is(.input, .search-input, .field .select, .institution-card .select) {
+  background-color: #fff;
+  border-color: #dcd5c7;
+  color: var(--ink);
+  caret-color: #895710;
+  transition: border-color .15s, box-shadow .15s;
+}
+.field .select, .institution-card .select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 20 20'%3E%3Cpath fill='none' stroke='%23746a58' stroke-width='1.7' d='m5 8 5 5 5-5'/%3E%3C/svg%3E");
+  cursor: pointer;
+  min-width: 0;
+}
+.input::placeholder, .search-input::placeholder { color: #897f6e }
+:is(.input, .search-input, .field .select, .institution-card .select):enabled:hover { border-color: #bea77a }
+:is(.input, .search-input, .field .select, .institution-card .select):enabled:focus {
+  outline: 2px solid transparent;
+  outline-offset: 0;
+  border-color: #b88318;
+  box-shadow: 0 0 0 3px #ffce3e45;
+}
+.field:focus-within > span:first-child { color: #895710 }
+:is(.input, .search-input, .field .select, .institution-card .select):disabled, .input[readonly] {
+  background-color: #f4f1eb;
+  color: var(--muted);
+}
+:is(.input, .field .select):enabled:is(:user-invalid, [aria-invalid="true"]) {
+  border-color: var(--red);
+  box-shadow: 0 0 0 3px #bd47331a;
+}
+.form-error, #reserve-error { color: var(--red) }
+.check-row input[type=checkbox], .range-field input[type=range], .projection-table input[type=checkbox],
+.task-check { accent-color: #ffce3e }
+.check-row, .check-row input:enabled, .projection-table input[type=checkbox]:enabled { cursor: pointer }
+.task-check { border-color: #d6cbb5 }
+.upload-zone { border-color: #d8bf86; background: #fffaf0; color: var(--muted) }
+.upload-zone strong, .upload-zone > svg { color: #895710 }
+.upload-zone:hover, .upload-zone:focus-within { background: #fff4cd; border-color: #ac7910 }
+
+/* 弹窗与通知 */
+.modal-backdrop { background: #251c1266 }
+.modal { background: #fffefa; box-shadow: 0 20px 68px #32200e38 }
+.modal-footer { background: #faf8f2 }
+.close-btn { color: var(--muted) }
+.close-btn:hover { background: var(--blue-soft); color: var(--ink) }
+.detail-item, .task-row, .brief-item, .notification-row { border-bottom-color: var(--line) }
+.notification-row { background: #fff9e8 }
+.notification-row.read { background: #fffefa }
+.notification-row.read .notification-body { opacity: 1 }
+.notification-row.read .notification-icon { background: #f2efe8; color: var(--muted) }
+.notification-body strong { color: var(--ink) }
+@media print {
+  .kpi-card.featured { background: #fff; border-color: var(--line) }
+  .kpi-card, .owner-card, .platform-card, .goal-card, .research-card, .account-branch { box-shadow: none }
+}

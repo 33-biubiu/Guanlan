@@ -1,0 +1,71 @@
+/* A single scrolling sheet, with the host's Save/Cancel footer kept visible. */
+#bank-check-form{font-size:14px;line-height:1.55;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#bank-check-form [hidden]{display:none!important}
+#bank-check-form input,#bank-check-form select{min-width:0;width:100%;font:inherit;min-height:38px}
+#bank-check-form .bc-note{margin:0 0 3px;color:#625d53}
+.bc-tools,.bc-archive{display:flex;align-items:center;gap:10px;margin:16px 0}
+#bank-check-form #bc-search{max-width:270px}
+#bank-check-form #bc-owner{width:auto;flex-shrink:0}
+.bc-line,.bc-old-line{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);align-items:center;gap:12px;text-align:right}
+.bc-line>:first-child,.bc-old-line>:first-child{text-align:left}
+.bc-line>*{min-width:0}
+.bc-line input{text-align:right;padding:7px 10px}
+.bc-line input[aria-invalid=true]{background:#fff6f2;border-color:#ce7450}
+.bc-head{position:sticky;top:-24px;z-index:1;background:#f7f5ef;border-radius:9px;padding:9px 14px;color:#655f51;font-size:13px}
+.bc-bank{padding:12px 14px;border-bottom:1px solid var(--line)}
+.bc-bank:focus-within{background:#fffdf6}
+.bc-toggle{background:none;border:0;display:grid;grid-template-columns:12px 1fr;column-gap:8px;align-items:center;padding:2px 0;line-height:1.45}
+.bc-toggle:before{content:'';width:6px;height:6px;border-right:1.5px solid;border-bottom:1.5px solid;transform:rotate(-45deg);color:#856118}
+.bc-toggle[aria-expanded=true]:before{transform:rotate(45deg)}
+.bc-toggle span{grid-column:2;color:#866013;font-size:13px}
+.bc-toggle:hover span{text-decoration:underline}
+.bc-toggle strong,.bc-book strong{font-size:15px;font-weight:620}
+.bc-book small,.bc-old-line small{display:block;font-size:13px;color:#706a5e}
+.bc-detail{margin-top:12px;background:#faf9f6;border-radius:10px;padding:12px}
+.bc-detail .bc-note{font-size:13px}
+.bc-group{padding:9px 0}
+.bc-group+.bc-group{border-top:1px solid var(--line)}
+.bc-group:last-child{padding-bottom:0}
+.bc-group .bc-line>:first-child{font-weight:600}
+.bc-item{display:flex;align-items:baseline;justify-content:space-between;gap:12px;color:#6e675b;font-size:13px;padding:5px 0 0 12px}
+.bc-item span:last-child{flex:0 0 auto}
+.bc-item em{margin-left:5px;font-style:normal;color:#875c10}
+.bc-even{color:#24715b;font-weight:600}
+.bc-diff{color:#a44829;font-weight:600}
+.bc-pending,[data-bc-message]{color:#77541b;margin:6px 0 0;padding-left:20px;font-size:13px}
+.bc-pending span{display:inline-block;margin-left:8px}
+.bc-recent{margin:14px 0;border:1px solid var(--line);border-radius:11px;padding:10px 14px;background:#fffdf8}
+.bc-recent>summary{cursor:pointer;font-weight:550;color:#77510a}
+.bc-archive{flex-wrap:wrap;margin:10px 0}
+.bc-archive label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#bank-check-form #bc-history{width:auto}
+.bc-archive small,#bc-old small{font-size:13px;color:var(--muted)}
+#bc-old section{padding:10px 0;border-top:1px solid var(--line)}
+.bc-old-line{font-size:13px;padding:4px 0}
+.bc-old-line:not(:first-child){color:#6b655a}
+.bc-old-line:not(:first-child) strong{padding-left:12px;font-weight:400}
+#bc-status{margin-right:auto;align-self:center;color:#76520d;font-size:13px;line-height:1.4}
+@media(max-width:740px){
+  .bc-head{display:none}
+  .bc-bank{padding:14px 0;border-top:1px solid var(--line);border-bottom:0}
+  .bc-line,.bc-old-line{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px}
+  .bc-line output{font-size:14px}
+  .bc-bank>.bc-line>.bc-book:before{content:'当前账面';display:block;color:#6e685c;font-size:12px}
+  .bc-line input{text-align:left}
+  #bank-check-form input,#bank-check-form select{font-size:16px;min-height:42px}
+  .bc-tools{margin:12px 0}
+  #bank-check-form #bc-search{max-width:none}
+  #bank-check-form #bc-owner{max-width:48%}
+  .bc-detail{padding:10px}
+  .bc-item{padding-left:0;gap:6px}
+  .bc-item span:last-child{flex-shrink:1;text-align:right}
+  .bc-pending,[data-bc-message]{padding-left:0}
+  .bc-pending span{margin:0}
+  .bc-old-line{padding:8px 0;gap:2px 8px}
+  .bc-old-line>:nth-child(2){grid-row:2;grid-column:1;text-align:left}
+  .bc-old-line>:last-child{grid-row:1;grid-column:2}
+  .bc-old-line:not(:first-child) strong{padding-left:0}
+  #bank-check-form #bc-history{max-width:100%}
+  .modal-footer:has(#bc-save){flex-wrap:wrap;gap:8px}
+  #bc-status:not(:empty){flex-basis:100%;text-align:center}
+}

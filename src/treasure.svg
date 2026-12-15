@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" fill="none" aria-hidden="true">
+  <defs>
+    <filter id="glpigSoft" x="-60%" y="-150%" width="220%" height="400%">
+      <feGaussianBlur stdDeviation="4.5"/>
+    </filter>
+    <filter id="glpigGloss" x="-80%" y="-130%" width="260%" height="360%">
+      <feGaussianBlur stdDeviation="1.3"/>
+    </filter>
+    <radialGradient id="glpigShell" cx=".34" cy=".2" r=".81">
+      <stop stop-color="#fff"/>
+      <stop offset=".33" stop-color="#fffdf8"/>
+      <stop offset=".56" stop-color="#fff4df"/>
+      <stop offset=".75" stop-color="#ffdbb1"/>
+      <stop offset=".89" stop-color="#f4ac78"/>
+      <stop offset=".97" stop-color="#ed9b61"/>
+      <stop offset="1" stop-color="#ffbd70"/>
+    </radialGradient>
+    <radialGradient id="glpigGlaze" cx=".46" cy=".52" r=".55">
+      <stop offset=".69" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".93" stop-color="#fffcbd" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#fffeca" stop-opacity=".87"/>
+    </radialGradient>
+    <radialGradient id="glpigPink">
+      <stop stop-color="#ff8066" stop-opacity=".67"/>
+      <stop offset="1" stop-color="#ff9974" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glpigBrown">
+      <stop stop-color="#ac4510"/>
+      <stop offset="1" stop-color="#bc490d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glpigLeg" x2=".95" y2=".31">
+      <stop stop-color="#f4a366"/>
+      <stop offset=".23" stop-color="#ffe1b5"/>
+      <stop offset=".63" stop-color="#ffc18b"/>
+      <stop offset="1" stop-color="#d87337"/>
+    </linearGradient>
+    <linearGradient id="glpigShade" x1=".3" x2=".5" y2="1">
+      <stop stop-color="#a4400d" stop-opacity=".92"/>
+      <stop offset=".57" stop-color="#c74d20" stop-opacity=".06"/>
+      <stop offset=".88" stop-color="#fca360" stop-opacity=".09"/>
+      <stop offset="1" stop-color="#fff293" stop-opacity=".69"/>
+    </linearGradient>
+    <linearGradient id="glpigTail" x1="0" y1="1" x2=".38" y2=".05">
+      <stop stop-color="#c6662d"/>
+      <stop offset=".4" stop-color="#ffae72"/>
+      <stop offset=".8" stop-color="#ffd79a"/>
+      <stop offset="1" stop-color="#fff4da"/>
+    </linearGradient>
+    <radialGradient id="glpigEar" cx=".29" cy=".2" r=".89">
+      <stop stop-color="#fff"/>
+      <stop offset=".28" stop-color="#fff7e6"/>
+      <stop offset=".65" stop-color="#ffd5b2"/>
+      <stop offset=".88" stop-color="#ffac7d"/>
+      <stop offset="1" stop-color="#e77d43"/>
+    </radialGradient>
+    <linearGradient id="glpigLining" x1="0" x2=".78" y2=".8">
+      <stop stop-color="#db653a"/>
+      <stop offset=".47" stop-color="#f98a65"/>
+      <stop offset=".86" stop-color="#ffc198"/>
+      <stop offset="1" stop-color="#ffdbb7"/>
+    </linearGradient>
+    <radialGradient id="glpigEye" cx=".43" cy=".35" r=".7">
+      <stop stop-color="#67402c"/>
+      <stop offset=".45" stop-color="#40251c"/>
+      <stop offset=".78" stop-color="#2c1816"/>
+      <stop offset="1" stop-color="#ae6239"/>
+    </radialGradient>
+    <linearGradient id="glpigBridge" x1=".48" y1="0" x2=".43" y2="1">
+      <stop stop-color="#fff2dc"/>
+      <stop offset=".22" stop-color="#ffd2b1"/>
+      <stop offset=".57" stop-color="#ffa181"/>
+      <stop offset=".91" stop-color="#eb6d49"/>
+      <stop offset="1" stop-color="#ffab7a"/>
+    </linearGradient>
+    <radialGradient id="glpigNose" cx=".36" cy=".17" r=".82">
+      <stop stop-color="#ffe6d0"/>
+      <stop offset=".55" stop-color="#ffbe9d"/>
+      <stop offset=".88" stop-color="#ff9978"/>
+      <stop offset="1" stop-color="#ff8763"/>
+    </radialGradient>
+    <linearGradient id="glpigNostril" x1=".15" y1=".05" x2=".7" y2="1">
+      <stop stop-color="#862e1f"/>
+      <stop offset=".62" stop-color="#bd492e"/>
+      <stop offset="1" stop-color="#f27753"/>
+    </linearGradient>
+    <linearGradient id="glpigEdge" x2="1" y2="0">
+      <stop stop-color="#d37906"/>
+      <stop offset=".05" stop-color="#ffc427"/>
+      <stop offset=".16" stop-color="#ffdf5a"/>
+      <stop offset=".24" stop-color="#fff591"/>
+      <stop offset=".34" stop-color="#ffd72d"/>
+      <stop offset=".51" stop-color="#ffa604"/>
+      <stop offset=".71" stop-color="#e67c03"/>
+      <stop offset=".84" stop-color="#ffb412"/>
+      <stop offset=".94" stop-color="#ffdd40"/>
+      <stop offset="1" stop-color="#da6904"/>
+    </linearGradient>
+    <linearGradient id="glpigRim" x1=".18" x2=".89" y2=".97">
+      <stop stop-color="#fffde2"/>
+      <stop offset=".24" stop-color="#ffff89"/>
+      <stop offset=".51" stop-color="#ffdc23"/>
+      <stop offset=".8" stop-color="#ffab00"/>
+      <stop offset="1" stop-color="#fff24a"/>
+    </linearGradient>
+    <linearGradient id="glpigGold" x1=".21" y1=".06" x2=".72" y2="1">
+      <stop stop-color="#ffa00d"/>
+      <stop offset=".32" stop-color="#ffc222"/>
+      <stop offset=".67" stop-color="#ffdf38"/>
+      <stop offset=".97" stop-color="#ffbc06"/>
+    </linearGradient>
+    <linearGradient id="glpigCut" x1=".18" y1=".04" x2=".74" y2=".99">
+      <stop stop-color="#d57300"/>
+      <stop offset=".56" stop-color="#ffb300"/>
+      <stop offset="1" stop-color="#fff882"/>
+    </linearGradient>
+    <linearGradient id="glpigStamp" x1=".16" y1="0" x2=".22" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".55" stop-color="#fffabc"/>
+      <stop offset="1" stop-color="#fff074"/>
+    </linearGradient>
+    <linearGradient id="glpigSide" x1=".5" y1="0" x2=".36" y2="1">
+      <stop stop-color="#ffa70c"/>
+      <stop offset=".16" stop-color="#fff567"/>
+      <stop offset=".4" stop-color="#ffb30c"/>
+      <stop offset=".62" stop-color="#ed7a00"/>
+      <stop offset=".79" stop-color="#ffab01"/>
+      <stop offset="1" stop-color="#d06200"/>
+    </linearGradient>
+    <path id="glpigYen" d="m-11-13 11 12 11-12M-11-1H11M-10 6H10M0 0V15" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="glpigCoin">
+      <path d="M-34 0v8a34 10 0 0 0 68 0V0Z" fill="#c76500"/>
+      <path d="M-34 0v6.6a34 10 0 0 0 68 0V0Z" fill="url(#glpigEdge)"/>
+      <path d="M-32 3v6.4M-29 5v6.4M-25 6.7v6.4M-20.5 8v6.3M-15 9v6.4M-9 9.6V16M-3 10v6.4M3 10v6.4M9 9.6V16M15 9v6.4M20.5 8v6.3M25 6.7v6.4M29 5v6.4M32 3v6.4" stroke="#b95800" stroke-width="1.25" opacity=".44"/>
+      <path d="M-33 3v5.5M-30 5v5.8M-26 6.7v6M-21.5 8v6M-16 9v6M-10 9.6v6M-4 10v6M2 10v6M8 9.6v6M14 9v6M19.5 8v6M24 6.7v6M28 5v6M31 3v6" stroke="#fff4a9" opacity=".48"/>
+      <ellipse rx="34" ry="10.4" fill="url(#glpigRim)"/>
+      <ellipse rx="29" ry="8" fill="url(#glpigGold)" stroke="url(#glpigCut)" stroke-width="1.4"/>
+      <path d="M-33-2C-29-8-10-11 10-9.8" stroke="#fffddd" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M-32 3.2C-23 11.5 18 12.4 30 4.9" stroke="#fff5a1" stroke-width="1.2"/>
+      <use href="#glpigYen" stroke="#db7402" transform="scale(1 .28) rotate(-25)" opacity=".58"/>
+      <use href="#glpigYen" stroke="#fff59a" transform="translate(-.7 -.9) scale(1 .28) rotate(-25)"/>
+    </g>
+    <path id="glpigSpark" d="M0-16C1.8-4 3-2 11 0 3 2 1.8 4 0 16-1.8 4-3 2-11 0-3-2-1.8-4 0-16Z"/>
+    <path id="glpigCast" d="M36 153C36 111 74 78 130 76 183 74 233 102 233 150 233 197 193 224 136 224 77 224 36 198 36 153Z"/>
+    <path id="glpigFoot" d="M-19 0-14 25C-13 33 10 33 13 26L19 1Z"/>
+    <g id="glpigHoof">
+      <use href="#glpigFoot" fill="url(#glpigLeg)"/>
+      <use href="#glpigFoot" fill="url(#glpigShade)"/>
+    </g>
+    <path id="glpigCurl" d="M224 144C235 151 252 144 249 131 246 121 235 125 238 134 241 144 261 143 262 125"/>
+    <g id="glpigPupil">
+      <ellipse cy="1" rx="6.8" ry="8.75" fill="#fff" opacity=".89"/>
+      <ellipse rx="6.3" ry="8.2" fill="url(#glpigEye)"/>
+      <ellipse cx="-1.7" cy="-3.3" rx="1.9" ry="2.1" fill="#fff"/>
+      <circle cx="2.4" cy="3.1" r=".95" fill="#ffa56c"/>
+    </g>
+    <g id="glpigHole">
+      <ellipse cy=".7" rx="4.3" ry="6.9" fill="#ffd6b1"/>
+      <ellipse rx="4.3" ry="6.7" fill="url(#glpigNostril)"/>
+    </g>
+    <clipPath id="glpigSlot"><path d="M0 -60H300V107L0 65Z"/></clipPath>
+  </defs>
+
+  <g filter="url(#glpigSoft)">
+    <ellipse cx="151" cy="225" rx="127" ry="15" fill="#dd7001" opacity=".32"/>
+    <ellipse cx="141" cy="225" rx="88" ry="11" fill="#bf5104" opacity=".43"/>
+    <ellipse cx="222" cy="236" rx="65" ry="11" fill="#b94e02" opacity=".45"/>
+  </g>
+  <ellipse cx="109" cy="236" rx="27" ry="5.5" fill="url(#glpigBrown)" opacity=".69"/>
+  <ellipse cx="69" cy="222" rx="22" ry="5" fill="url(#glpigBrown)"/>
+  <g stroke-linecap="round">
+    <use href="#glpigCurl" stroke="#dc732b" transform="translate(0 1)" stroke-width="8"/>
+    <use href="#glpigCurl" stroke="url(#glpigTail)" stroke-width="8.2"/>
+    <path d="M239 129C242 123 248 127 249 132M253 137Q260 134 261 126" stroke="#fffbdf" stroke-width="2.3"/>
+  </g>
+  <use href="#glpigHoof" transform="translate(68 194) rotate(5) scale(.91 .92)"/>
+  <use href="#glpigHoof" transform="translate(168 191) scale(.9 .95)"/>
+  <use href="#glpigHoof" transform="translate(111 204) rotate(5) scale(1.11 1.05)"/>
+  <use href="#glpigHoof" transform="translate(192 197) rotate(-6)"/>
+  <path d="M59 116C49 104 49 72 58 67 66 61 91 74 101 89Z" fill="url(#glpigEar)"/>
+  <path d="M61 106C57 101 54 76 61 74 67 72 78 81 84 89Z" fill="url(#glpigLining)"/>
+  <use href="#glpigCast" fill="url(#glpigShell)"/>
+  <use href="#glpigCast" fill="url(#glpigGlaze)"/>
+  <path d="M162 81C195 87 221 106 228 135 217 110 194 94 162 81Z" fill="#fff" opacity=".81" filter="url(#glpigGloss)"/>
+  <path d="M185 94Q202 99 213 118Q203 107 185 102Z" fill="#fff" opacity=".54" filter="url(#glpigGloss)"/>
+  <ellipse cx="81" cy="104" rx="21" ry="6" transform="rotate(-27 81 104)" fill="#fff" filter="url(#glpigGloss)"/>
+  <ellipse cx="209" cy="184" rx="32" ry="29" transform="rotate(-28 209 184)" fill="url(#glpigBrown)" opacity=".33"/>
+  <ellipse cx="163" cy="87" rx="31" ry="6" fill="#ef8711" opacity=".29" filter="url(#glpigSoft)"/>
+  <g transform="translate(163 88) rotate(8)">
+    <rect x="-24" y="-2.6" width="48" height="7" rx="4" fill="#fff5dd"/>
+    <rect x="-24" y="-3.5" width="48" height="6.6" rx="4" fill="#ba693b"/>
+    <rect x="-22.5" y="-2.6" width="45" height="4" rx="2.4" fill="#5e331f"/>
+  </g>
+  <ellipse cx="123" cy="105" rx="22" ry="9" fill="#c06933" opacity=".32" filter="url(#glpigSoft)" transform="rotate(-22 123 105)"/>
+  <path d="M99 106C97 94 105 74 119 64 127 58 133 63 135 71 139 84 138 96 130 104 122 112 100 115 99 106Z" fill="url(#glpigEar)"/>
+  <path d="M104 104C102 93 115 72 123 72 128 72 131 91 124 98 119 104 105 109 104 104Z" fill="url(#glpigLining)"/>
+  <path d="M101 96C104 81 117 65 125 65" stroke="#fff" stroke-width="3.4" stroke-linecap="round" filter="url(#glpigGloss)"/>
+  <ellipse cx="109" cy="158" rx="23" ry="14" fill="url(#glpigPink)"/>
+  <ellipse cx="47" cy="151" rx="11" ry="15" fill="url(#glpigPink)"/>
+  <use href="#glpigPupil" transform="translate(50 129) rotate(8) scale(.75 .92)"/>
+  <use href="#glpigPupil" transform="translate(96 135) rotate(-5)"/>
+  <ellipse cx="62" cy="166" rx="31" ry="24" fill="#d45922" opacity=".32" filter="url(#glpigSoft)"/>
+  <g transform="translate(43 157) rotate(-10)">
+    <path d="M0-22C11-22 31-17 34-1 37 15 16 24 0 22Z" fill="url(#glpigBridge)"/>
+    <ellipse rx="26" ry="22" fill="url(#glpigNose)"/>
+    <path d="M-23-9C-17-21 1-25 15-17" stroke="#fff9e9" stroke-width="2.5" stroke-linecap="round" filter="url(#glpigGloss)"/>
+    <path d="M-19-12Q-16-16-10-17" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+    <use href="#glpigHole" transform="translate(-11 0) scale(.88 .97)"/>
+    <use href="#glpigHole" transform="translate(7.3 1)"/>
+  </g>
+
+  <g clip-path="url(#glpigSlot)"><g class="drop-coin">
+  <g transform="translate(161 41) rotate(18)">
+    <ellipse cx="4.9" rx="26.6" ry="32.7" fill="url(#glpigSide)"/>
+    <path d="m11-29.8 4.7 0M17-26l4 0M21-21h4.2M24-15h4.4M26-9h4.4M27-2h4.4M27 5h4M25 12h4.5M22 18h5M18 24h4.7M12 29h5" stroke="#cc6400" stroke-width="1.3" opacity=".52"/>
+    <ellipse rx="27.8" ry="32.7" fill="url(#glpigRim)" stroke="#ffad08" stroke-width=".85"/>
+    <ellipse rx="23.7" ry="27.9" fill="url(#glpigGold)" stroke="url(#glpigCut)" stroke-width="1.8"/>
+    <path d="M-27-3C-26-21-13-34 3-32 12-31 18-25 21-21" stroke="#fffbd3" stroke-width="1.9" stroke-linecap="round"/>
+    <g transform="scale(.87 1)">
+      <use href="#glpigYen" transform="translate(1.9 2.1)" stroke="#dd7900"/>
+      <use href="#glpigYen" transform="translate(.8 1)" stroke="#ffab0a"/>
+      <use href="#glpigYen" stroke="url(#glpigStamp)"/>
+    </g>
+  </g>
+
+  </g></g>
+
+  <g transform="translate(246 211)">
+    <use href="#glpigCoin"/>
+    <use href="#glpigCoin" x="1" y="-8"/>
+    <use href="#glpigCoin" x="-1" y="-16"/>
+    <use href="#glpigCoin" y="-24"/>
+    <use href="#glpigCoin" x="2" y="-32"/>
+    <use href="#glpigCoin" x="1" y="-40"/>
+  </g>
+  <ellipse cx="223" cy="219" rx="25" ry="15" fill="url(#glpigBrown)" opacity=".78"/>
+  <g transform="translate(195 226) scale(.98 1)">
+    <use href="#glpigCoin"/>
+    <use href="#glpigCoin" x="-2" y="-8"/>
+    <use href="#glpigCoin" y="-16"/>
+    <use href="#glpigCoin" x="2" y="-24"/>
+  </g>
+  <ellipse cx="257" cy="241" rx="36" ry="8" fill="url(#glpigBrown)" opacity=".63"/>
+  <use href="#glpigCoin" transform="translate(259 228) scale(.94 1)"/>
+  <g fill="#fff" class="shine-stars">
+    <use href="#glpigSpark" transform="translate(219 61) scale(1.31)"/>
+    <use href="#glpigSpark" transform="translate(247 86) scale(.62)"/>
+    <use href="#glpigSpark" transform="translate(29 91) scale(.85)"/>
+    <use href="#glpigSpark" transform="translate(222 169) scale(.59)"/>
+    <use href="#glpigSpark" transform="translate(173 207) scale(.53)"/>
+    <use href="#glpigSpark" transform="translate(145 20) scale(.52)"/>
+    <circle cx="96" cy="45" r="3.3" opacity=".89"/>
+    <circle cx="31" cy="202" r="3.9" opacity=".9"/>
+  </g>
+</svg>
